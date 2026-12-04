@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIDS REMINDER – Free Android Study Routine Reminder</title>
+  <meta name="description" content="SIDS REMINDER is a free, offline Android app that reminds you of your daily study routine with notifications and Bengali or English voice. Download the APK.">
+  <meta name="theme-color" content="#07070a">
+  <meta property="og:title" content="SIDS REMINDER – Download for Android">
+  <meta property="og:description" content="Free offline study routine reminders with Bengali and English voice.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="SIDS REMINDER">
+      <img src="assets/icon.svg" alt="" width="34" height="34">
+      <span>SIDS <b>REMINDER</b></span>
+    </a>
+    <nav class="links" id="links">
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#routine" data-i18n="nav.routine">Routine</a>
+      <a href="#install" data-i18n="nav.install">Install</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">বাংলা</button>
+      <a class="btn btn-small" href="#download" data-i18n="nav.download">Download</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="pill"><i class="dot"></i><span data-i18n="hero.badge">Free • Works offline • Android 11+</span></span>
+        <h1><span data-i18n="hero.t1">Never miss</span> <em data-i18n="hero.t2">a single study session.</em></h1>
+        <p class="lead" data-i18n="hero.sub">SIDS REMINDER turns your daily routine into loud, reliable reminders – with notifications, snooze, and a voice that speaks in Bengali or English.</p>
+        <div class="cta-row">
+          <a class="btn btn-big" id="dlHero" href="https://github.com/saikotdas751-oss/SIDREMINDER/releases/latest/download/SidsReminder.apk">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 3v11.2l4.1-4.1 1.4 1.4L12 17l-5.5-5.5 1.4-1.4L12 14.2V3zM5 19h14v2H5z"/></svg>
+            <span data-i18n="hero.cta">Download APK</span>
+          </a>
+          <a class="btn btn-ghost btn-big" href="#install" data-i18n="hero.how">How to install</a>
+        </div>
+        <p class="meta" id="heroMeta"><span data-i18n="hero.meta">Latest build • free • no account needed</span></p>
+        <p class="warn" id="platformNote" hidden data-i18n="hero.desktop">You are on a computer. Open this page on your Android phone to install the app.</p>
+      </div>
+
+      <div class="phone-wrap" id="phoneWrap">
+        <div class="glow"></div>
+        <div class="phone" id="phone">
+          <div class="notch"></div>
+          <div class="screen">
+            <div class="app-title">SIDS REMINDER</div>
+            <div class="clock" id="demoClock">--:--:--</div>
+            <div class="date" id="demoDate">&nbsp;</div>
+            <div class="card next">
+              <small data-i18n="ph.next">NEXT REMINDER</small>
+              <strong id="demoNext">–</strong>
+              <div class="count" id="demoCount">–</div>
+            </div>
+            <div class="card prog">
+              <svg viewBox="0 0 44 44" class="ring" aria-hidden="true">
+                <circle cx="22" cy="22" r="18" class="ring-bg"/>
+                <circle cx="22" cy="22" r="18" class="ring-fg" id="demoRing"/>
+              </svg>
+              <div>
+                <small data-i18n="ph.today">TODAY'S PROGRESS</small>
+                <strong id="demoDone">–</strong>
+              </div>
+            </div>
+            <div class="toggle"><span data-i18n="ph.on">Reminders ON</span></div>
+          </div>
+        </div>
+        <div class="float f1"><b>05:30</b> Wake Up</div>
+        <div class="float f2">🔔 Snooze 5 min</div>
+        <div class="float f3">🔊 বাংলা / English</div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div><b data-count="11">0</b><span data-i18n="st.1">daily routine tasks</span></div>
+      <div><b data-count="56">0</b><span data-i18n="st.2">motivation messages</span></div>
+      <div><b data-count="2">0</b><span data-i18n="st.3">voice languages</span></div>
+      <div><b data-count="0">0</b><span data-i18n="st.4">internet needed</span></div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="f.eyebrow">FEATURES</span>
+        <h2 data-i18n="f.title">Built to keep you on schedule</h2>
+        <p data-i18n="f.sub">Everything runs on your phone. No login, no ads, no internet.</p>
+      </div>
+      <div class="grid">
+        <article class="feat reveal"><span class="ico">⏰</span><h3 data-i18n="f1.t">Reliable alarms</h3><p data-i18n="f1.d">Uses Android exact alarms when allowed, and comes back after reboot, update or time-zone change.</p></article>
+        <article class="feat reveal"><span class="ico">🔊</span><h3 data-i18n="f2.t">Bengali &amp; English voice</h3><p data-i18n="f2.d">The reminder is spoken aloud. If a language is missing, the app explains it and falls back safely.</p></article>
+        <article class="feat reveal"><span class="ico">😴</span><h3 data-i18n="f3.t">Snooze &amp; complete</h3><p data-i18n="f3.d">Tap Complete, Snooze 5 or Snooze 10 right from the notification. Snooze schedules a real new reminder.</p></article>
+        <article class="feat reveal"><span class="ico">🛠️</span><h3 data-i18n="f4.t">Fully editable routine</h3><p data-i18n="f4.d">Add, edit or delete tasks, change times, pick weekdays, write your own messages, restore defaults anytime.</p></article>
+        <article class="feat reveal"><span class="ico">📈</span><h3 data-i18n="f5.t">Honest progress</h3><p data-i18n="f5.d">Daily percentage and a 7-day overview. Tasks are never completed automatically and old days are not faked.</p></article>
+        <article class="feat reveal"><span class="ico">🔥</span><h3 data-i18n="f6.t">8-week motivation</h3><p data-i18n="f6.d">A new message, challenge and action every day for 8 weeks, all stored inside the app.</p></article>
+        <article class="feat reveal"><span class="ico">🌙</span><h3 data-i18n="f7.t">Midnight-safe sessions</h3><p data-i18n="f7.d">The 10:00 PM – 12:30 AM session is handled correctly across midnight.</p></article>
+        <article class="feat reveal"><span class="ico">🔒</span><h3 data-i18n="f8.t">Private by design</h3><p data-i18n="f8.d">Your routine and progress stay on your phone. No account, no tracking, no cloud.</p></article>
+      </div>
+    </section>
+
+    <!-- ROUTINE -->
+    <section class="section" id="routine">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="r.eyebrow">DEFAULT ROUTINE</span>
+        <h2 data-i18n="r.title">A full study day, ready to go</h2>
+        <p data-i18n="r.sub">These are the built-in times. You can change every one of them in the app.</p>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="section download" id="download">
+      <div class="dl-card reveal">
+        <img src="assets/icon.svg" alt="" width="84" height="84">
+        <h2 data-i18n="d.title">Get SIDS REMINDER</h2>
+        <p data-i18n="d.sub">Free APK for Android 11 and newer.</p>
+        <a class="btn btn-big" id="dlMain" href="https://github.com/saikotdas751-oss/SIDREMINDER/releases/latest/download/SidsReminder.apk">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 3v11.2l4.1-4.1 1.4 1.4L12 17l-5.5-5.5 1.4-1.4L12 14.2V3zM5 19h14v2H5z"/></svg>
+          <span data-i18n="hero.cta">Download APK</span>
+        </a>
+        <ul class="facts" id="facts">
+          <li><span data-i18n="d.version">Version</span><b id="fVersion">latest</b></li>
+          <li><span data-i18n="d.size">Size</span><b id="fSize">≈ 22 MB</b></li>
+          <li><span data-i18n="d.date">Released</span><b id="fDate">–</b></li>
+          <li><span data-i18n="d.dl">Downloads</span><b id="fCount">–</b></li>
+        </ul>
+        <a class="alt-link" href="https://github.com/saikotdas751-oss/SIDREMINDER/releases" target="_blank" rel="noopener" data-i18n="d.all">All versions on GitHub →</a>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section class="section" id="install">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="i.eyebrow">INSTALL</span>
+        <h2 data-i18n="i.title">Install in 4 steps</h2>
+        <p data-i18n="i.sub">The app is not on Google Play, so Android asks for one extra permission.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><i>1</i><h3 data-i18n="i1.t">Download</h3><p data-i18n="i1.d">Tap Download APK. If your browser warns that this type of file can be harmful, choose Download anyway.</p></div>
+        <div class="step reveal"><i>2</i><h3 data-i18n="i2.t">Open the file</h3><p data-i18n="i2.d">Open SidsReminder.apk from your notifications or the Downloads folder.</p></div>
+        <div class="step reveal"><i>3</i><h3 data-i18n="i3.t">Allow install</h3><p data-i18n="i3.d">If Android asks, allow your browser to "Install unknown apps", then go back and tap Install.</p></div>
+        <div class="step reveal"><i>4</i><h3 data-i18n="i4.t">Set it up</h3><p data-i18n="i4.d">Open the app, allow notifications and exact alarms, then press Test notification and Test voice.</p></div>
+      </div>
+      <div class="tips reveal">
+        <h3 data-i18n="tip.t">For the most reliable reminders</h3>
+        <ul>
+          <li data-i18n="tip.1">Allow notifications and exact alarms (Settings tab in the app).</li>
+          <li data-i18n="tip.2">Set the app's battery use to "Unrestricted" or "No restrictions".</li>
+          <li data-i18n="tip.3">If your phone has "Autostart", turn it on for SIDS REMINDER.</li>
+          <li data-i18n="tip.4">Install Bengali text-to-speech voice data if you want Bengali voice.</li>
+        </ul>
+        <p class="small" data-i18n="tip.n">Some phone makers stop background apps, so no app can promise perfect timing on every phone.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 data-i18n="q.title">Questions, answered</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-i18n="q1.q">Is it free? Does it need internet?</summary><p data-i18n="q1.a">It is completely free and works fully offline. There is no login, subscription or ads.</p></details>
+        <details><summary data-i18n="q2.q">Is the APK safe to install?</summary><p data-i18n="q2.a">The app is built automatically from the public source code on GitHub, so you can read exactly what it does. It only asks for notification, alarm and restart permissions.</p></details>
+        <details><summary data-i18n="q3.q">Why does Android show a warning?</summary><p data-i18n="q3.a">Android warns about every app installed outside Google Play. It is a normal message for APK files.</p></details>
+        <details><summary data-i18n="q4.q">Bengali voice does not speak. Why?</summary><p data-i18n="q4.a">Your phone needs Bengali text-to-speech voice data. Open Settings in the app, see the voice status, and tap Install voice data. Until then the app speaks English.</p></details>
+        <details><summary data-i18n="q5.q">Will reminders always arrive exactly on time?</summary><p data-i18n="q5.a">Very often yes, when exact alarms are allowed and battery limits are off. But some phones restrict background apps, so exact timing cannot be guaranteed everywhere.</p></details>
+        <details><summary data-i18n="q6.q">Which Android versions work?</summary><p data-i18n="q6.a">Android 11 and newer, including Android 12, 13 and 14.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand"><img src="assets/icon.svg" alt="" width="28" height="28"><span>SIDS <b>REMINDER</b></span></div>
+    <p><span data-i18n="ft.t">Made for focused students.</span> <a href="https://github.com/saikotdas751-oss/SIDREMINDER" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
